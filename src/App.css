@@ -1,0 +1,21 @@
+/* “Student Management App” (Mini CRUD)
+Goal: Build a simple app to manage a list of students.
+:white_check_mark: Features:
+Add a new student (name, class, age)
+List all students
+Edit a student (inline or with a modal/form)
+Delete a student
+:white_check_mark: Components:
+StudentForm – for adding/editing a student (with state)
+StudentList – displays all students
+StudentItem – individual student card or row
+App – manages global state and functions (CRUD)
+:white_check_mark: Concepts to Practice:
+Passing student data & functions (onDelete, onEdit) via props
+Using useState for managing the list
+Conditional rendering (e.g., show edit form on click)
+Split logic using reusable components
+Basic validation
+:art: Styling Suggestions:
+Use .css classes for structure (e.g., form, card, btn)
+Use inline styles for dynamic styling (e.g., button background, hover color) */
